@@ -1,1 +1,1 @@
-Welcome to the Pawn wiki!
+* [[Burning Crusade stats]]
