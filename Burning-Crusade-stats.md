@@ -12,6 +12,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |ExpertiseRating|9|`/pawn compare 19351`|
 |HasteRating|35|`/pawn compare 32570`|
 |HitRating|19|`/pawn compare 32570`|
+||10|`/pawn compare 18500`|
 |HitRatingShort||`/script PawnUIGetAllTextForItem("item:24051")`|
 |ParryRating|20|`/pawn compare 19351`|
 |ParryRatingShort||`/script PawnUIGetAllTextForItem("item:24036")`|
