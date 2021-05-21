@@ -22,6 +22,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |SpellCritRating|14|`/pawn compare 16947`|
 |SpellCritRating2|20|`/pawn compare 24256`|
 |SpellCritRatingShort||`/script PawnUIGetAllTextForItem("item:24050")`|
+|SpellDamage2|39|`/pawn compare 24256`|
 |SpellDamageAndHealing|64+22|`/pawn compare 34360`|
 |SpellHasteRating|25|`/pawn compare 34360`|
 |SpellHasteRatingShort||`/script PawnUIGetAllTextForItem("item:35315")`|
