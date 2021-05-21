@@ -4,7 +4,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |-|-|-|
 |BlockRating|10|`/pawn compare 18499`|
 |CritRating|14|`/pawn compare 15062`|
-||17|`/pawn compare 30710`|
+|CritRating2|17|`/pawn compare 30710`|
 |CritRatingShort|28|`/pawn compare item:789::::::78`|
 |DefenseRating|6|`/pawn compare 19867`|
 |DefenseRatingSimple|4|`/pawn compare item:789::::::89`|
@@ -13,14 +13,14 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |ExpertiseRating|9|`/pawn compare 19351`|
 |HasteRating|35|`/pawn compare 32570`|
 |HitRating|19|`/pawn compare 32570`|
-||10|`/pawn compare 18500`|
+|HitRating2|10|`/pawn compare 18500`|
 |HitRatingShort||`/script PawnUIGetAllTextForItem("item:24051")`|
 |ParryRating|20|`/pawn compare 19351`|
 |ParryRatingShort||`/script PawnUIGetAllTextForItem("item:24036")`|
 |ResilienceRating|24|`/pawn compare 29181`|
 |ResilienceRatingShort||`/script PawnUIGetAllTextForItem("item:24053")`|
 |SpellCritRating|14|`/pawn compare 16947`|
-||20|`/pawn compare 24256`|
+|SpellCritRating2|20|`/pawn compare 24256`|
 |SpellCritRatingShort||`/script PawnUIGetAllTextForItem("item:24050")`|
 |SpellDamageAndHealing|64+22|`/pawn compare 34360`|
 |SpellHasteRating|25|`/pawn compare 34360`|
