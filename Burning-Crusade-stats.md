@@ -36,3 +36,4 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |RedSocket|1|`/pawn compare 24266`|
 |YellowSocket|1|`/pawn compare 24266`|
 |BlueSocket|1|`/pawn compare 24266`|
+|MetaSocket|1|`/pawn compare 28224`|
