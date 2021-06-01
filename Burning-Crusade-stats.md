@@ -13,6 +13,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |DodgeRatingShort|12|`/pawn compare item:789::::::1754`|
 |ExpertiseRating|9|`/pawn compare 19351`|
 |FeralApMoonkin|712|`/pawn compare 29171`|
+|FeralApMoonkin2|337|`/pawn compare 21268`|
 |HasteRating|35|`/pawn compare 32570`|
 |HitRating|19|`/pawn compare 32570`|
 |HitRating2|10|`/pawn compare 18500`|
