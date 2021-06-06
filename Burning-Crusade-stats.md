@@ -3,6 +3,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |Stat|Quantity|How to see it|
 |-|-|-|
 |BlockRating|10|`/pawn compare 18499`|
+|BlockRating2|15|`/pawn compare 29323`|
 |CritRating|14|`/pawn compare 15062`|
 |CritRating2|17|`/pawn compare 30710`|
 |CritRatingShort|28|`/pawn compare item:789::::::78`|
@@ -10,6 +11,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |DefenseRating2|27|`/pawn compare 29171`|
 |DefenseRatingSimple|4|`/pawn compare item:789::::::89`|
 |DodgeRating|12|`/pawn compare 11755`|
+|DodgeRating2|26|`/pawn compare 29323`|
 |DodgeRatingShort|12|`/pawn compare item:789::::::1754`|
 |ExpertiseRating|9|`/pawn compare 19351`|
 |FeralApMoonkin|712|`/pawn compare 29171`|
