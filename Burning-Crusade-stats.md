@@ -2,6 +2,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 
 |Stat|Quantity|How to see it|
 |-|-|-|
+|ArcaneSpellDamage3|4|`/pawn compare item:789::::::-21`|
 |BlockRating|10|`/pawn compare 18499`|
 |BlockRating2|15|`/pawn compare 29323`|
 |CritRating|14|`/pawn compare 15062`|
@@ -15,16 +16,21 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |DodgeRatingShort|12|`/pawn compare item:789::::::1754`|
 |ExpertiseRating|9|`/pawn compare 19351`|
 |FeralApMoonkin|712|`/pawn compare 29171`|
+|FireSpellDamage3|4|`/pawn compare item:789::::::-22`|
+|FrostSpellDamage3|4|`/pawn compare item:789::::::-23`|
 |HasteRating|35|`/pawn compare 32570`|
 |Healing3|43|`/pawn compare item:24593::::::-38`|
 |HitRating|19|`/pawn compare 32570`|
 |HitRating2|10|`/pawn compare 18500`|
 |HitRatingShort||`/script PawnUIGetAllTextForItem("item:24051")`|
+|Hp55|1|`/pawn compare item:789::::::-28`|
 |Mp54||`/script PawnUIGetAllTextForItem("item:24057")`|
+|NatureSpellDamage3|4|`/pawn compare item:789::::::-24`|
 |ParryRating|20|`/pawn compare 19351`|
 |ParryRatingShort||`/script PawnUIGetAllTextForItem("item:24036")`|
 |ResilienceRating|24|`/pawn compare 29181`|
 |ResilienceRatingShort||`/script PawnUIGetAllTextForItem("item:24053")`|
+|ShadowSpellDamage4|4|`/pawn compare item:789::::::-25`|
 |SpellCritRating|14|`/pawn compare 16947`|
 |SpellCritRating2|20|`/pawn compare 24256`|
 |SpellCritRatingShort||`/script PawnUIGetAllTextForItem("item:24050")`|
