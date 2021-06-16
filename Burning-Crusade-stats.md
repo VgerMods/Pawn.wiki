@@ -7,6 +7,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |BlockRating2|15|`/pawn compare 29323`|
 |CritRating|14|`/pawn compare 15062`|
 |CritRating2|17|`/pawn compare 30710` or `30258`|
+|CritRating3|42|`/pawn compare 28796`|
 |CritRatingShort|28|`/pawn compare item:789::::::78`|
 |DefenseRating|6|`/pawn compare 19867`|
 |DefenseRating2|27|`/pawn compare 29171`|
