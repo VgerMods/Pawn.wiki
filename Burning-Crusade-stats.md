@@ -54,3 +54,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |YellowSocket|1|`/pawn compare 24266`|
 |BlueSocket|1|`/pawn compare 24266`|
 |MetaSocket|1|`/pawn compare 28224`|
+
+Example of a fully-socketed and enchanted helm, including a meta gem:
+
+`/script DEFAULT_CHAT_FRAME:AddMessage("\124cff0070dd\124Hitem:32087:3003:24058:32409:\124h[drink me]\124h\124r");`
