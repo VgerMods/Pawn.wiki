@@ -1,4 +1,8 @@
-The following stats are new in Burning Crusade Classic—here's how to see them in-game:
+The following stats are new in Burning Crusade Classic—here's how to see them in-game.
+
+To extract the text from the tooltip:
+* Alt+click the item in the Compare tab
+* `/script PawnUIGetAllTextForItem("item:12345")`
 
 |Stat|Quantity|How to see it|
 |-|-|-|
