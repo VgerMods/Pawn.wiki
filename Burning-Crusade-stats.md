@@ -24,7 +24,7 @@ The following stats are new in Burning Crusade Classic—here's how to see them 
 |Healing3|43|`/pawn compare item:24593::::::-38`|
 |HitRating|19|`/pawn compare 32570`|
 |HitRating2|10|`/pawn compare 18500`|
-|HitRatingShort||`/script PawnUIGetAllTextForItem("item:24051")`|
+|HitRatingShort|8|`/pawn tooltip 24051`|
 |Hp55|1|`/pawn compare item:789::::::-28`|
 |Mp54||`/script PawnUIGetAllTextForItem("item:24057")`|
 |NatureSpellDamage3|4|`/pawn compare item:789::::::-24`|
