@@ -3,5 +3,7 @@ The following stats are new in Wrath of the Lich King Classic—here's how to se
 |Stat|Quantity|How to see it|
 |-|-|-|
 |ArmorPenetrationRating|18|`/pawn compare 32497`|
+|ArmorPenetrationShort|16|`/script PawnUIGetAllTextForItem("item:40002")`|
+|ExpertiseRatingShort|12|`/script PawnUIGetAllTextForItem("item:39910")`|
 |FeralApWrath|n/a|`/pawn compare 29171`|
 |SpellPower2|59|`/pawn compare 40585`|
