@@ -7,3 +7,4 @@ The following stats are new in Wrath of the Lich King Classic—here's how to se
 |ExpertiseRatingShort|12|`/script PawnUIGetAllTextForItem("item:39910")`|
 |FeralApWrath|n/a|`/pawn compare 29171`|
 |SpellPower2|59|`/pawn compare 40585`|
+|SpellPower3|15|`/pawn compare item:20686::::::2159`|
