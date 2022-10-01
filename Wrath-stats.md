@@ -6,6 +6,8 @@ The following stats are new in Wrath of the Lich King Classic—here's how to se
 |ArmorPenetrationShort|16|`/script PawnUIGetAllTextForItem("item:40002")`|
 |ExpertiseRatingShort|12|`/script PawnUIGetAllTextForItem("item:39910")`|
 |FeralApWrath|n/a|`/pawn compare 29171`|
-|ParryRating2|39|`/pawn compare 42884`|
+|ParryRating*|39|`/pawn compare 42884`|
 |SpellPower2|59|`/pawn compare 40585`|
 |SpellPower3|15|`/pawn compare item:20686::::::2159`|
+
+\* Alternate ParryRating string for zhCN has an extra `点`.
