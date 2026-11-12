@@ -13,7 +13,7 @@ These are the most common added or significantly changed stats that I've found i
 |DodgePercent|1|`/pawn compare left 18511 right 18511`|
 |ParryPercent|1|`/pawn compare left 19168 right 19168`|
 |Rap|5|`/pawn compare left 3040 right 3040`|
-|SpellHasteCombined|2|`/pawn compare left 240128 right 240128`|
+|HasteCombined|2|`/pawn compare left 240128 right 240128`|
 |Healing4|68|`/pawn compare left 2816 right 2816`|
 |SpellDamageAndHealing|48, 16|`/pawn compare left 2042 right 2042`|
 |SpellDamage3|8|`/pawn compare left 20641 right 20641`|
