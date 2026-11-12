@@ -24,3 +24,5 @@ These are the most common added or significantly changed stats that I've found i
 |NatureSpellDamage2|4|`/pawn compare left item:6554::::::::60::::1:12760 right item:6554::::::::60::::1:12760`|
 |ShadowSpellDamage2|28|`/pawn compare left 2816 right 2816`|
 |SpellPenetrationForever|8|`/pawn compare left 944 right 944`|
+|BlockValueForever|23|`/pawn compare left 18499 right 18499`|
+|AllResist|10|`/pawn compare left 12410 right 12410`|
