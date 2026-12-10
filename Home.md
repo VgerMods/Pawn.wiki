@@ -22,6 +22,8 @@ Welcome, Pawn developer! This is intended as a quick guide on how to get started
 \
 [[How to support new stats]]
 \
+[[How to update stat weights]]
+\
 [[How to release a new version]]
 \
 [[Examples of changes I made for Forever]]
