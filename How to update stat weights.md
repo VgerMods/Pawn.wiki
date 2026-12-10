@@ -1,4 +1,4 @@
-# How to update new stat weights
+# How to update default stat weights
 
 Pawn's default stat weights come from a variety of sources, depending on the game version: some are edited fully manually, and some come from simulators in a machine-readable format and transformed via script. But they all work pretty much the same.
 
@@ -56,4 +56,6 @@ The file is structured largely the same as `AskMrRobot.lua` except with a big if
 
 ## How to make updates
 
-Updating the stat weights is pretty straightforward: you just change the numbers in the appropriate file.
+Updating the stat weights is pretty straightforward: you just change the numbers in the appropriate file. Then, once that's done, each file has a version number at the top that should be changed to match the next released version of Pawn. For example, if the current released version of Pawn is 3.20.5, and you're working on new retail stat weights for Pawn 3.20.6, then `Pawn.lua` will have `PawnVersion = 3.2006` at the top, and `AskMrRobot.lua` should have `PawnMrRobotLastUpdatedVersion = 3.2006` at the top to match.
+
+When logging in, Pawn checks that number to the last version of Pawn the player used. If the player just upgraded to a version of Pawn with new default stat weights, it does a one-time clear of cached data that depended on the old stat weights.
